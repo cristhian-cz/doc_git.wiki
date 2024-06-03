@@ -5,6 +5,7 @@ instalación Python
 //verificamos si tenemos Python con el siguiente comando desde consola
 
 Python --version
+
 //descargamos desde la pagina 
 
 https://www.python.org/
